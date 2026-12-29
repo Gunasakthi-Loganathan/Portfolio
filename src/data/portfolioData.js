@@ -146,10 +146,10 @@ export const SKILL_CATEGORIES = [
     id: "tools",
     label: "Tools & Platforms",
     summary:
-      "Version control, CI automation, cloud backends, notebooks, and AI engineering assistants.",
+      "Version control, CI automation, cloud backends, AI assistants, and UI/UX design tools.",
     groups: [
       {
-        title: "Engineering Stack",
+        title: "Engineering & Design Stack",
         items: [
           { name: "Git & GitHub", tier: "Version Control" },
           { name: "GitHub Actions", tier: "CI/CD" },
@@ -159,6 +159,10 @@ export const SKILL_CATEGORIES = [
           { name: "Vercel", tier: "Deployment" },
           { name: "ChatGPT", tier: "AI Workflow" },
           { name: "Claude", tier: "AI Workflow" },
+          { name: "Figma", tier: "UI/UX Design" },
+          { name: "Adobe Photoshop", tier: "Visual Design" },
+          { name: "Adobe Illustrator", tier: "Vector Graphics" },
+          { name: "Canva", tier: "Graphics" },
         ],
       },
     ],
