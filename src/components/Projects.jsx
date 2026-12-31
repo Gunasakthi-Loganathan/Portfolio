@@ -19,29 +19,30 @@ function ProjectDiagram({ type }) {
         viewBox="0 0 360 130"
         className="h-full w-full"
         role="img"
-        aria-label="ROCT hybrid OCR and MLOps pipeline diagram"
+        aria-label="ROCT Studio Gemini Vision, offline fallback, layout engine, and vector PDF diagram"
       >
-        <g fontFamily="JetBrains Mono, monospace" fontSize="10" fontWeight="600">
-          <rect x="12" y="42" width="76" height="44" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
-          <text x="50" y="62" textAnchor="middle" fill="var(--text-primary)">Image</text>
-          <text x="50" y="75" textAnchor="middle" fontSize="8.5" fill="var(--text-muted)">Otsu + Crop</text>
+        <g fontFamily="JetBrains Mono, monospace" fontSize="9.5" fontWeight="600">
+          <rect x="10" y="42" width="76" height="44" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
+          <text x="48" y="61" textAnchor="middle" fill="var(--text-primary)">Upload</text>
+          <text x="48" y="74" textAnchor="middle" fontSize="8" fill="var(--text-muted)">Crop / Paste</text>
 
-          <line x1="88" y1="64" x2="124" y2="64" stroke="#3b82f6" strokeWidth="1.6" strokeDasharray="4 3" />
+          <line x1="86" y1="54" x2="118" y2="34" stroke="#22d3ee" strokeWidth="1.4" />
+          <line x1="86" y1="74" x2="118" y2="94" stroke="#3b82f6" strokeWidth="1.4" strokeDasharray="4 3" />
 
-          <rect x="124" y="42" width="96" height="44" rx="8" fill="rgba(59,130,246,0.16)" stroke="#22d3ee" strokeWidth="1.4" />
-          <text x="172" y="62" textAnchor="middle" fill="var(--text-primary)">Tesseract.js</text>
-          <text x="172" y="75" textAnchor="middle" fontSize="8.5" fill="#22d3ee">Confidence UI</text>
+          <rect x="118" y="12" width="112" height="40" rx="8" fill="rgba(59,130,246,0.16)" stroke="#22d3ee" strokeWidth="1.4" />
+          <text x="174" y="30" textAnchor="middle" fill="var(--text-primary)">Gemini Vision</text>
+          <text x="174" y="43" textAnchor="middle" fontSize="8" fill="#22d3ee">OCR + Shapes</text>
 
-          <line x1="220" y1="54" x2="256" y2="32" stroke="#22d3ee" strokeWidth="1.4" />
-          <line x1="220" y1="74" x2="256" y2="96" stroke="#3b82f6" strokeWidth="1.4" />
+          <rect x="118" y="76" width="112" height="40" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
+          <text x="174" y="94" textAnchor="middle" fill="var(--text-primary)">Offline Engine</text>
+          <text x="174" y="107" textAnchor="middle" fontSize="8" fill="var(--text-muted)">Tesseract + Shapes</text>
 
-          <rect x="256" y="12" width="92" height="40" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
-          <text x="302" y="30" textAnchor="middle" fill="var(--text-primary)">Gemini API</text>
-          <text x="302" y="43" textAnchor="middle" fontSize="8.5" fill="var(--text-muted)">Text Refine</text>
+          <line x1="230" y1="34" x2="262" y2="54" stroke="#22d3ee" strokeWidth="1.4" />
+          <line x1="230" y1="94" x2="262" y2="74" stroke="#3b82f6" strokeWidth="1.4" />
 
-          <rect x="256" y="76" width="92" height="40" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
-          <text x="302" y="94" textAnchor="middle" fill="var(--text-primary)">MLOps Eval</text>
-          <text x="302" y="107" textAnchor="middle" fontSize="8.5" fill="var(--text-muted)">CER · WER · F1</text>
+          <rect x="262" y="42" width="88" height="44" rx="8" fill="var(--bg-surface-solid)" stroke="rgba(148,163,184,0.32)" />
+          <text x="306" y="61" textAnchor="middle" fill="var(--text-primary)">SVG Canvas</text>
+          <text x="306" y="74" textAnchor="middle" fontSize="8" fill="var(--text-muted)">jsPDF · TXT</text>
         </g>
       </svg>
     );

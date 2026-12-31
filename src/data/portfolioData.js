@@ -221,34 +221,36 @@ export const PROJECTS = [
   {
     slug: "roct-ocr-system",
     featured: true,
-    category: "AI & MLOps",
-    title: "ROCT — Optical Character Recognition & Hybrid AI Pipeline",
+    category: "Document AI & Full-Stack",
+    title: "ROCT Studio — Document Intelligence, OCR & Vector Layout Workspace",
     tagline:
-      "Browser-first Tesseract.js OCR paired with an Express/Gemini correction service and a reproducible Python MLOps toolkit.",
+      "Full-stack document intelligence studio pairing multi-model Gemini Vision & shape extraction with offline Tesseract.js fallback, tilt-compensated layout reconstruction, interactive SVG editing, and vector PDF export.",
     problemStatement:
-      "Client-side OCR frequently struggles with noisy lighting, skew, and low-confidence tokens, while many academic OCR demos lack reproducible dataset audits or rigorous error metrics.",
+      "Traditional OCR outputs flat unformatted text that loses multi-column tables, camera tilt alignment, and embedded diagrams, while failing completely when cloud AI keys are unavailable.",
     motivation:
-      "Combine zero-friction browser OCR with optional LLM-assisted text refinement and a disciplined Python validation, preprocessing, and evaluation suite.",
+      "Build a resilient document-to-editable-canvas studio combining cloud Vision intelligence, deterministic offline OCR and geometric shape fallbacks, vector PDF export, and a clean Python MLOps evaluation toolkit.",
     architectureSummary:
-      "A 3-part architecture: React + Vite client running Tesseract.js with interactive crop/preprocessing controls, an Express API proxy calling Gemini with timeout/retry safety, and a dependency-free Python MLOps pipeline (`ml_pipeline`) for dataset audits, deterministic manifest splits, and CER/WER/F1 evaluation.",
+      "Three coordinated subsystems: (1) a React + Vite interactive canvas with dual offline engines (Tesseract.js dual-pass preprocessing + word-masked pixel shape detector), tilt-compensated paragraph/column reconstruction, and vector jsPDF export; (2) an Express + @google/genai backend (/api/image-to-text, /api/correct) with multi-model Vision fallback and coordinate sanitization; and (3) a dependency-free Python MLOps pipeline (ml_pipeline) for dataset audits, CER/WER metrics, and standalone inference.",
     tech: [
       "React.js",
       "Vite",
-      "Tesseract.js",
       "Express.js",
-      "Gemini API",
+      "Gemini Vision AI",
+      "Tesseract.js",
+      "jsPDF",
       "Python",
       "GitHub Actions",
     ],
     contributions: [
-      "Built browser OCR workflow with image upload, drag-and-drop, crop, confidence scoring, and low-confidence word highlighting.",
-      "Engineered Express correction endpoint (`/api/correct`) with explicit missing-key handling, timeouts, and input length guards.",
-      "Developed Python MLOps modules for dataset leakage checks, contrast/Otsu preprocessing, synthetic baseline dry runs, and CER/WER/F1 reports.",
-      "Integrated GitHub Actions CI for unit, integration, smoke, and secret-scan verification.",
+      "Built Image-to-Text & Shape Recognition via Gemini Vision (/api/image-to-text) with an offline Tesseract.js dual-pass and word-masked pixel shape detector fallback.",
+      "Engineered spatial layout reconstruction (layoutExtractor.js) with column splitting, camera-tilt baseline compensation, and aligned single-box/table formatting.",
+      "Developed an interactive isotropic SVG shape and draggable text canvas with vector jsPDF and UTF-8 TXT export, plus a Text-to-Text Studio with Levenshtein local recovery.",
+      "Maintained a Python MLOps toolkit (dataset audits, deterministic splits, TemplateClassifier dry runs, CER/WER metrics) verified by 32 JS tests, 13 Python tests, and GitHub Actions CI.",
     ],
     challengesSolved: [
-      "Kept browser OCR functional offline/without API keys while returning explicit 503 diagnostics when Gemini is unconfigured.",
-      "Prevented train/test leakage via duplicate grouping and deterministic seeded manifest splits.",
+      "Prevented text labels inside diagrams from splitting surrounding shapes by masking recognized alphanumeric Tesseract boxes prior to connected-component shape classification.",
+      "Avoided diagonal photo tilt fragmenting paragraphs into staggered boxes via linear skew-baseline fitting across left-margin anchors.",
+      "Ensured offline resilience when GEMINI_API_KEY is unconfigured via explicit 503 diagnostics triggering local OCR, geometric shape detection, and lexicon spell-repair.",
     ],
     github:
       "https://github.com/Gunasakthi-Loganathan/ROCT-recognition-of-characters-using-Tesseract",
@@ -445,7 +447,7 @@ export const GITHUB_REPOS_FALLBACK = [
   {
     name: "ROCT-recognition-of-characters-using-Tesseract",
     description:
-      "Hybrid browser OCR with Tesseract.js, Gemini AI correction backend, and a Python MLOps dataset/evaluation toolkit.",
+      "Full-stack document intelligence studio with Gemini Vision & shape extraction, offline Tesseract.js fallback, SVG layout canvas, vector jsPDF export, and Python MLOps toolkit.",
     language: "JavaScript",
     stargazers_count: 1,
     forks_count: 0,

@@ -35,16 +35,16 @@ const SYSTEM_MODES = [
   },
   {
     id: "ocr",
-    label: "OCR",
-    title: "ROCT Recognition & MLOps",
+    label: "ROCT",
+    title: "ROCT Studio · Vision & Layout",
     summary:
-      "Browser Tesseract.js inference paired with Gemini text refinement and CER/WER validation.",
+      "Gemini Vision & shape extraction with offline Tesseract.js fallback, layout engine, and vector jsPDF export.",
     nodes: [
-      { id: "img", label: "Image Input", x: 56, y: 80 },
-      { id: "pre", label: "Otsu + Crop", x: 56, y: 184 },
-      { id: "tess", label: "Tesseract.js", x: 216, y: 132, core: true },
-      { id: "llm", label: "Gemini API", x: 376, y: 80 },
-      { id: "eval", label: "CER / WER", x: 376, y: 184 },
+      { id: "img", label: "Image / Crop", x: 56, y: 80 },
+      { id: "pre", label: "Offline OCR", x: 56, y: 184 },
+      { id: "tess", label: "Gemini Vision", x: 216, y: 132, core: true },
+      { id: "llm", label: "Layout Engine", x: 376, y: 80 },
+      { id: "eval", label: "SVG + jsPDF", x: 376, y: 184 },
     ],
     edges: [
       [56, 80, 216, 132],
@@ -52,7 +52,7 @@ const SYSTEM_MODES = [
       [216, 132, 376, 80],
       [216, 132, 376, 184],
     ],
-    telemetry: ["Live on Vercel", "CI Verified"],
+    telemetry: ["Live on Vercel", "32 JS + 13 Py Tests"],
   },
   {
     id: "sec",
