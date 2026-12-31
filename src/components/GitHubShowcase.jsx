@@ -121,7 +121,11 @@ export default function GitHubShowcase() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div
+          className={`grid grid-cols-1 gap-5 md:grid-cols-2 ${
+            repos.length === 3 ? "lg:grid-cols-3" : ""
+          }`}
+        >
           {repos.map((repo, idx) => {
             const langColor =
               LANGUAGE_COLORS[repo.language] || "var(--accent-cyan)";

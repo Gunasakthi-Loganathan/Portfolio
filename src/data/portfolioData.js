@@ -290,31 +290,6 @@ export const PROJECTS = [
     diagramType: "security",
   },
   {
-    slug: "language-translation-app",
-    featured: false,
-    category: "Full-Stack Web",
-    title: "Language Translation Web Application",
-    tagline:
-      "Full-stack multilingual text translation interface built with a React frontend and Python Flask API backend.",
-    problemStatement:
-      "Delivering fast cross-language text conversion requires decoupling responsive frontend state from backend translation API orchestration.",
-    motivation:
-      "Build a clean, accessible translation workflow with real-time input handling and a modular Python Flask API layer.",
-    architectureSummary:
-      "React + Vite frontend communicating over a proxied `/api` boundary with a lightweight Flask backend service.",
-    tech: ["React.js", "JavaScript", "Python", "Flask", "CSS3"],
-    contributions: [
-      "Built responsive React translation UI with clear source/target language controls.",
-      "Configured Flask REST API backend and frontend proxy routing for smooth development and deployment.",
-    ],
-    challengesSolved: [
-      "Streamlined frontend-to-Flask API request proxying and responsive state updates.",
-    ],
-    github: "https://github.com/Gunasakthi-Loganathan/translation-project",
-    liveLink: "https://translation-project-wheat.vercel.app/",
-    diagramType: "translation",
-  },
-  {
     slug: "gts-ml-data-analytics",
     featured: false,
     category: "Data Science & ML",
@@ -489,17 +464,6 @@ export const GITHUB_REPOS_FALLBACK = [
     html_url: "https://github.com/Gunasakthi-Loganathan/SAFEHEX_project",
     homepage: "https://safehex-project.vercel.app",
     pushed_at: "2026-05-17T07:09:59Z",
-  },
-  {
-    name: "translation-project",
-    description:
-      "Multilingual translation application built with a React frontend and Python Flask API backend.",
-    language: "JavaScript",
-    stargazers_count: 0,
-    forks_count: 0,
-    html_url: "https://github.com/Gunasakthi-Loganathan/translation-project",
-    homepage: "https://translation-project-wheat.vercel.app",
-    pushed_at: "2026-05-31T06:10:43Z",
   },
   {
     name: "Machine-Learning-Data-Analytics-GTS-Internship-",
